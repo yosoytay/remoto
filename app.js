@@ -647,7 +647,7 @@ function acomodarSegunElTipo(esAndroid) {
   const tira = $('tiraDeAtajos');
   tira.dataset.tipo = esAndroid ? 'android' : 'pc';
   visor.ponerSinPuntero(esAndroid);
-  for (const id of ['pegar', 'archivos', 'teclado']) $(id).hidden = esAndroid;
+  for (const id of ['pegar', 'archivos', 'teclado', 'atajosArriba']) $(id).hidden = esAndroid;
   if (esAndroid) { tira.hidden = false; $('atajos').setAttribute('aria-pressed', 'true'); $('panelArchivos').hidden = true; }
 }
 $('atajos').addEventListener('click', () => {
@@ -657,6 +657,12 @@ $('atajos').addEventListener('click', () => {
 });
 // Los botones de la tira no le sacan el foco a la pantalla: si no, al tocarlos se soltaría todo allá.
 $('tiraDeAtajos').addEventListener('mousedown', (ev) => ev.preventDefault());
+// Los atajos que se usan seguido (escritorios, Tab y recorte) están en la barra de arriba, a mano.
+$('atajosArriba').addEventListener('mousedown', (ev) => ev.preventDefault());
+$('atajosArriba').addEventListener('click', (ev) => {
+  const boton = ev.target.closest('button');
+  if (boton && sesion) visor.atajo(boton.dataset.atajo);
+});
 $('tiraDeAtajos').addEventListener('click', (ev) => {
   const boton = ev.target.closest('button');
   if (!boton || !sesion) return;

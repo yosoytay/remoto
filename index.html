@@ -57,6 +57,12 @@
       <strong id="nombre" class="nombre"></strong>
       <span id="estado" class="estado"></span>
       <span id="medidas" class="medidas"></span>
+      <span id="atajosArriba" class="atajosArriba">
+        <button type="button" class="boton" data-atajo="escritorioIzquierdo" aria-label="Escritorio de la izquierda" title="Pasa al escritorio de la izquierda (Ctrl+Windows+flecha izquierda)">◀</button>
+        <button type="button" class="boton" data-atajo="escritorioDerecho" aria-label="Escritorio de la derecha" title="Pasa al escritorio de la derecha (Ctrl+Windows+flecha derecha)">▶</button>
+        <button type="button" class="boton" data-atajo="tab" title="Tab">Tab</button>
+        <button type="button" class="boton" data-atajo="recorte" aria-label="Recorte" title="Abre el recorte de pantalla de Windows en la PC (Windows+Shift+S)">✂</button>
+      </span>
       <button id="pegar" type="button" class="boton" aria-label="Pegar" title="Pegar en la PC lo copiado en este equipo">📋</button>
       <button id="archivos" type="button" class="boton" aria-label="Archivos" title="Archivos">📁</button>
       <button id="reunion" type="button" class="boton" aria-label="Reunión" title="Mandar el audio de una reunión" hidden>🎙</button>
@@ -69,17 +75,13 @@
       <button type="button" data-global="inicio" title="Inicio">○ Inicio</button>
       <button type="button" data-global="recientes" title="Aplicaciones recientes">□ Recientes</button>
       <button type="button" data-global="despertar" title="Prende la pantalla">☀ Despertar</button>
-      <button type="button" data-atajo="tab">Tab</button>
       <button type="button" data-atajo="esc">Esc</button>
       <button type="button" data-fijar="ControlLeft" aria-pressed="false" title="Queda apretada hasta la próxima tecla o clic">Ctrl</button>
       <button type="button" data-fijar="ShiftLeft" aria-pressed="false" title="Queda apretada hasta la próxima tecla o clic">Shift</button>
       <button type="button" data-fijar="ControlLeft ShiftLeft" aria-pressed="false" title="Quedan apretadas hasta la próxima tecla o clic">Ctrl+Shift</button>
       <button type="button" data-atajo="alttab">Alt+Tab</button>
       <button type="button" data-atajo="escritorio" title="Muestra el escritorio (Windows+D)">Win+D</button>
-      <button type="button" data-atajo="escritorioIzquierdo" title="Pasa al escritorio de la izquierda (Ctrl+Windows+flecha izquierda)">◀ Escritorio</button>
-      <button type="button" data-atajo="escritorioDerecho" title="Pasa al escritorio de la derecha (Ctrl+Windows+flecha derecha)">Escritorio ▶</button>
       <button type="button" data-atajo="tareas" title="Abre el Administrador de tareas (Ctrl+Shift+Esc)">Adm. de tareas</button>
-      <button type="button" data-atajo="recorte" title="Abre el recorte de pantalla de Windows en la PC (Windows+Shift+S)">✂ Recorte</button>
     </div>
     <div id="escena" class="escena">
       <canvas id="pantalla" tabindex="0" aria-label="Pantalla de la PC"></canvas>

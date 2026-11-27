@@ -128,6 +128,10 @@ button:disabled { opacity: 0.55; cursor: default; }
   line-height: 1;
 }
 .medidas + .boton { margin-left: 4px; }
+/* Escritorios, Tab y recorte, juntos y separados un poco del resto de los botones. */
+.atajosArriba { flex: none; display: flex; gap: inherit; margin-right: 8px; }
+.atajosArriba[hidden] { display: none; }
+.atajosArriba .boton { font-size: 0.85rem; }
 
 .escena {
   position: relative;
@@ -274,4 +278,8 @@ button:disabled { opacity: 0.55; cursor: default; }
   .barra .medidas { display: none; }
   .barra .boton { min-width: 36px; padding: 0 5px; }
   .medidas + .boton { margin-left: 0; }
+  /* En el celular no entra todo en una línea: los cuatro atajos bajan a una segunda, dentro de la misma barra. */
+  .barra { flex-wrap: wrap; }
+  .atajosArriba { order: 1; width: 100%; margin-right: 0; }
+  .barra .atajosArriba .boton { flex: 1; }
 }
