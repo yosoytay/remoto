@@ -2,9 +2,9 @@
 // directo (una conexión de equipo a equipo, cifrada de punta a punta). No guarda claves a la vista: la llave del
 // equipo queda en el navegador de forma que ni esta misma página puede copiarla, y el PIN no se guarda nunca.
 // El ?v= es la versión: si la página es nueva, el navegador no usa un programa viejo que tenga guardado.
-import * as cripto from './cripto.js?v=0.4.1';
-import { pedir } from './presentador.js?v=0.4.1';
-import { crearVisor } from './visor.js?v=0.4.1';
+import * as cripto from './cripto.js?v=0.4.2';
+import { pedir } from './presentador.js?v=0.4.2';
+import { crearVisor } from './visor.js?v=0.4.2';
 
 const SERVIDORES_STUN = ['stun:stun.l.google.com:19302', 'stun:stun.sipgate.net:3478', 'stun:stun.nextcloud.com:3478'];
 const MINUTOS_SIN_MIRAR = 5;   // pasado ese rato con la página fuera de la vista, se vuelve a pedir el PIN

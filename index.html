@@ -10,7 +10,7 @@
   <title>TayRemotoControl</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icono-192.png">
-  <link rel="stylesheet" href="estilo.css?v=0.4.1">
+  <link rel="stylesheet" href="estilo.css?v=0.4.2">
 </head>
 <body>
   <!-- Emparejar: se ve solo en un equipo que todavía no está emparejado -->
@@ -61,6 +61,7 @@
         <button type="button" class="boton" data-atajo="escritorioIzquierdo" aria-label="Escritorio de la izquierda" title="Pasa al escritorio de la izquierda (Ctrl+Windows+flecha izquierda)">◀</button>
         <button type="button" class="boton" data-atajo="escritorioDerecho" aria-label="Escritorio de la derecha" title="Pasa al escritorio de la derecha (Ctrl+Windows+flecha derecha)">▶</button>
         <button type="button" class="boton" data-atajo="tab" title="Tab">Tab</button>
+        <button type="button" class="boton" data-atajo="alttab" title="Pasa a la ventana anterior (Alt+Tab)">Alt+Tab</button>
         <button type="button" class="boton" data-atajo="recorte" aria-label="Recorte" title="Abre el recorte de pantalla de Windows en la PC (Windows+Shift+S)">✂</button>
       </span>
       <button id="pegar" type="button" class="boton" aria-label="Pegar" title="Pegar en la PC lo copiado en este equipo">📋</button>
@@ -79,7 +80,6 @@
       <button type="button" data-fijar="ControlLeft" aria-pressed="false" title="Queda apretada hasta la próxima tecla o clic">Ctrl</button>
       <button type="button" data-fijar="ShiftLeft" aria-pressed="false" title="Queda apretada hasta la próxima tecla o clic">Shift</button>
       <button type="button" data-fijar="ControlLeft ShiftLeft" aria-pressed="false" title="Quedan apretadas hasta la próxima tecla o clic">Ctrl+Shift</button>
-      <button type="button" data-atajo="alttab">Alt+Tab</button>
       <button type="button" data-atajo="escritorio" title="Muestra el escritorio (Windows+D)">Win+D</button>
       <button type="button" data-atajo="tareas" title="Abre el Administrador de tareas (Ctrl+Shift+Esc)">Adm. de tareas</button>
     </div>
@@ -119,6 +119,6 @@
   </div>
 
   <p id="noSirve" class="hoja aviso" hidden></p>
-  <script type="module" src="app.js?v=0.4.1"></script>
+  <script type="module" src="app.js?v=0.4.2"></script>
 </body>
 </html>
